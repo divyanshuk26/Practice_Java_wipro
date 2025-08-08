@@ -1,0 +1,16 @@
+package projects;
+
+public class secured {
+	private double salary;
+
+    public void setSalary(double s) {
+        if (s > 0) {
+            salary = s;
+        }
+    }
+
+    public double getSalary() {
+        return salary;
+    }
+}
+
