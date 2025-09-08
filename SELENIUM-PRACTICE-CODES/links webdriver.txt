@@ -1,0 +1,5 @@
+Webdriver for selenium
+
+chrome -> https://googlechromelabs.github.io/chrome-for-testing/#stable
+edge -> https://developer.microsoft.com/en-in/microsoft-edge/tools/webdriver?form=MA13LH#downloads
+Firefox -> https://github.com/mozilla/geckodriver/releases

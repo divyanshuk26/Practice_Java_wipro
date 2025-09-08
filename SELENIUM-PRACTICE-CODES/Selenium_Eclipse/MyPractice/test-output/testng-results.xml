@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-27T20:10:56 IST" name="MySuite" finished-at="2025-08-27T20:11:04 IST" duration-ms="7842">
+    <groups>
+    </groups>
+    <test started-at="2025-08-27T20:10:56 IST" name="LoginTest" finished-at="2025-08-27T20:11:04 IST" duration-ms="7842">
+      <class name="Practice.demo1">
+        <test-method is-config="true" signature="initilizeBrowser()[pri:0, instance:Practice.demo1@3d285d7e]" started-at="2025-08-27T20:10:56 IST" name="initilizeBrowser" finished-at="2025-08-27T20:11:03 IST" duration-ms="7551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initilizeBrowser -->
+        <test-method signature="titleCheck()[pri:0, instance:Practice.demo1@3d285d7e]" started-at="2025-08-27T20:11:03 IST" name="titleCheck" finished-at="2025-08-27T20:11:03 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- titleCheck -->
+        <test-method signature="userLogin(java.lang.String,java.lang.String)[pri:0, instance:Practice.demo1@3d285d7e]" started-at="2025-08-27T20:11:03 IST" name="userLogin" finished-at="2025-08-27T20:11:03 IST" duration-ms="127" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Admin]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[admin123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- userLogin -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:Practice.demo1@3d285d7e]" started-at="2025-08-27T20:11:03 IST" name="teardown" finished-at="2025-08-27T20:11:04 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- Practice.demo1 -->
+    </test> <!-- LoginTest -->
+  </suite> <!-- MySuite -->
+</testng-results>
